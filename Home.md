@@ -1,5 +1,6 @@
 ### Lance Ray
 Collierville, TN
+
 **lance.ray@live.com**
 
 ## Career Summary
